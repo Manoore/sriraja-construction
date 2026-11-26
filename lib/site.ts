@@ -1,5 +1,7 @@
 /** Company details used across the site. Empty values are hidden until you fill them in. */
 export const site = {
+  /** true shows the coming-soon page instead of the full site. */
+  comingSoon: true,
   name: "SriRaja Construction",
   shortName: "SriRaja",
   url: "https://www.srirajaconstructions.com",
